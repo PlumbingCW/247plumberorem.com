@@ -323,3 +323,8 @@ main,.card,.link-list li{overflow-wrap:anywhere}
 .pagehead--home.has-hero .hero-bg{object-position:center bottom}
 .pagehead--home.has-hero::before{background:linear-gradient(90deg,rgba(21,36,29,.95) 0%,rgba(21,36,29,.84) 42%,rgba(21,36,29,.2) 75%,rgba(21,36,29,.08) 100%)}
 @media(max-width:768px){.pagehead--home.has-hero{min-height:0}.pagehead--home.has-hero::before{background:linear-gradient(180deg,rgba(21,36,29,.9) 0%,rgba(21,36,29,.78) 70%,rgba(21,36,29,.55) 100%)}}
+
+.hood-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.hood-links a{display:block;padding:12px 14px;border:1px solid var(--line,#d9d2c0);border-radius:10px;background:#fff;font-weight:600;text-decoration:none}
+.hood-links a:hover{border-color:var(--brass,#b8893a)}
+.hood-table td:nth-child(2),.hood-table th:nth-child(2){white-space:nowrap;width:1%}
